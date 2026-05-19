@@ -52,13 +52,13 @@ Ways to reduce trust risk:
 Instead of linking to:
 
 ```text
-macappstore://itunes.apple.com/app/6758053530
+macappstore://itunes.apple.com/app/6768043307
 ```
 
 link to:
 
 ```text
-https://jaywcjlove.github.io/maslink/?id=6758053530&l=cn&platform=mac
+https://maslink.hocgin.top/maslink/?id=6768043307&l=cn&platform=mac
 ```
 
 When the page opens, it will:
@@ -125,7 +125,7 @@ For GitHub Pages, set the publish folder to `/docs`.
 Example:
 
 ```text
-https://YOUR-DOMAIN/PATH/?id=6758053530&platform=mac
+https://YOUR-DOMAIN/PATH/?id=6768043307&platform=mac
 ```
 
 ## Config-free Lookup
