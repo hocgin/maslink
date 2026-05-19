@@ -58,7 +58,7 @@ macappstore://itunes.apple.com/app/6768043307
 link to:
 
 ```text
-https://maslink.hocgin.top/maslink/?id=6768043307&l=cn&platform=mac
+https://maslink.hocgin.top/?id=6768043307&l=cn&platform=ios
 ```
 
 When the page opens, it will:
