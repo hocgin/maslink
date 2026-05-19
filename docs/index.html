@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Apple App Store Deep Link Redirect</title>
+    <meta
+      name="description"
+      content="Redirect to the Mac App Store or iOS App Store from a normal HTTPS URL."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <section class="hero">
+          <div class="hero-grid">
+            <div>
+              <div class="badge">Apple App Store Redirect</div>
+              <div class="hero-app" id="hero-app">
+                <img id="hero-app-icon" src="" alt="" />
+                <div>
+                  <div class="hero-app-name" id="hero-app-name">-</div>
+                  <div class="hero-app-meta" id="hero-app-platform">-</div>
+                </div>
+              </div>
+              <h1>Store link bridge</h1>
+              <p class="lead">
+                Convert a normal <code>https://</code> page into a deep link for the
+                Mac App Store or iOS App Store, so GitHub README previews still have a
+                clickable entry point.
+              </p>
+            </div>
+
+            <div class="hero-aside">
+              <div class="stat-card">
+                <p class="stat-label">Open Fast</p>
+                <p class="stat-value">1 link</p>
+                <p class="stat-copy">
+                  Keep a shareable web URL, then jump straight into the store when the page loads.
+                </p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-label">Supported</p>
+                <p class="stat-value">Mac + iOS</p>
+                <p class="stat-copy">
+                  Works with <code>mac</code>, <code>ios</code>, <code>iphone</code>, and <code>ipad</code>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="content">
+          <div class="content-main">
+            <div class="panel">
+              <p class="status" id="status">
+                Preparing redirect…
+              </p>
+              <div class="button-row">
+                <a class="button button-primary" id="open-link" href="#">Open App Store</a>
+                <a class="button button-secondary" id="fallback-link" href="#" rel="noreferrer">
+                  Open Web Fallback
+                </a>
+              </div>
+              <p class="footer">
+                Example:
+                <code>?id=6758053530&amp;l=cn&amp;platform=mac</code>. Supported
+                platforms: <code>mac</code>, <code>ios</code>, <code>iphone</code>,
+                <code>ipad</code>.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="apps-top">
+          <p class="apps-section-title">Apps</p>
+          <div class="apps-list" id="apps-list"></div>
+        </section>
+      </section>
+    </main>
+    <script src="./app.js?i=1"></script>
+  </body>
+</html>
